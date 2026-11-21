@@ -1,0 +1,6 @@
+confidence_bucket,confidence_range,n_canonical_classes_mapped,n_public_instances,reliable_fine_grained
+exact,==1.0,20,PENDING_NO_DATA,yes
+approx_high,0.7-0.8,10,PENDING_NO_DATA,no
+approx_mid,0.5-0.6,22,PENDING_NO_DATA,no
+approx_low,<0.5,4,PENDING_NO_DATA,no
+unavailable,0.0,0,PENDING_NO_DATA,n/a

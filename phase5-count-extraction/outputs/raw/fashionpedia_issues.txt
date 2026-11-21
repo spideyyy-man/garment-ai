@@ -1,0 +1,4 @@
+INPUT_NOT_AVAILABLE for fashionpedia. Required files:
+  - instances_attributes_train2020.json (COCO: images/annotations/categories)
+  - instances_attributes_val2020.json (optional)
+Configure paths in config/paths.json (copy paths.example.json). No counts produced.

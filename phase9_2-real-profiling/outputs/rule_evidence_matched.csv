@@ -1,0 +1,11 @@
+rule_id,matched_real_attribute_name,matched_supercategory,n_instances
+R01,tank (top),nickname,2257
+R01,camisole,nickname,1087
+R03,polo (shirt),nickname,200
+R04,hoodie,nickname,420
+R05,classic (t-shirt),nickname,5603
+R05,raglan (t-shirt),nickname,178
+R05,ringer (t-shirt),nickname,80
+R09,jeans,nickname,3873
+R10,leggings,nickname,1877
+R11,sweatpants,nickname,119

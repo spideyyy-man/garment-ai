@@ -1,0 +1,29 @@
+canonical_id,canonical_name,macro_category,source_fp_label,mapping_type,confidence,cardinality,raw_pool_instances,source_unique_images,usable_training_instances,usability_tier,note
+101,t_shirt,upperwear,"top, t-shirt, sweatshirt",approximate,0.5,1:many,17025,16639,0,D_ambiguous_1many,"AMBIGUOUS: 'top, t-shirt, sweatshirt' pool of 17025 shared across classes [101, 109]; not assignable without disambiguation"
+103,casual_shirt,upperwear,"shirt, blouse",approximate,0.6,1:many,6263,6217,0,D_ambiguous_1many,"AMBIGUOUS: 'shirt, blouse' pool of 6263 shared across classes [103, 105]; not assignable without disambiguation"
+105,blouse_top,upperwear,"shirt, blouse",approximate,0.6,1:many,6263,6217,0,D_ambiguous_1many,"AMBIGUOUS: 'shirt, blouse' pool of 6263 shared across classes [103, 105]; not assignable without disambiguation"
+108,sweater_pullover,upperwear,sweater,exact,1.0,1:1,1515,1506,1515,A_exact,clean exact 1:1
+109,sweatshirt_hoodie,upperwear,"top, t-shirt, sweatshirt",approximate,0.5,1:many,17025,16639,0,D_ambiguous_1many,"AMBIGUOUS: 'top, t-shirt, sweatshirt' pool of 17025 shared across classes [101, 109]; not assignable without disambiguation"
+201,jeans,bottomwear,pants,approximate,0.5,1:many,12728,12660,0,D_ambiguous_1many,"AMBIGUOUS: 'pants' pool of 12728 shared across classes [201, 202, 203]; not assignable without disambiguation"
+202,trousers_formal,bottomwear,pants,approximate,0.5,1:many,12728,12660,0,D_ambiguous_1many,"AMBIGUOUS: 'pants' pool of 12728 shared across classes [201, 202, 203]; not assignable without disambiguation"
+203,chinos,bottomwear,pants,approximate,0.5,1:many,12728,12660,0,D_ambiguous_1many,"AMBIGUOUS: 'pants' pool of 12728 shared across classes [201, 202, 203]; not assignable without disambiguation"
+204,shorts,bottomwear,shorts,exact,1.0,1:1,2862,2851,2862,A_exact,clean exact 1:1
+207,skirt,bottomwear,skirt,exact,1.0,1:1,5208,5196,5208,A_exact,clean exact 1:1
+301,jacket,outerwear,jacket,exact,0.9,1:1,8016,7921,8016,A_exact,clean exact 1:1
+303,coat_overcoat,outerwear,coat,approximate,0.8,1:1,3228,3188,3228,B_approx_safe,approximate 1:1 (conf 0.8)
+305,cardigan,outerwear,cardigan,exact,1.0,1:1,1119,1113,1119,A_exact,clean exact 1:1
+306,waistcoat_vest,outerwear,vest,approximate,0.6,1:1,741,738,741,B_approx_safe,approximate 1:1 (conf 0.6)
+401,dress,one_piece,dress,exact,1.0,1:1,19247,19172,19247,A_exact,clean exact 1:1
+402,jumpsuit,one_piece,jumpsuit,exact,0.9,1:1,943,943,943,A_exact,clean exact 1:1
+701,handbag,accessories,"bag, wallet",approximate,0.6,1:many,7431,7112,0,D_ambiguous_1many,"AMBIGUOUS: 'bag, wallet' pool of 7431 shared across classes [701, 703]; not assignable without disambiguation"
+703,wallet_clutch,accessories,"bag, wallet",approximate,0.6,1:many,7431,7112,0,D_ambiguous_1many,"AMBIGUOUS: 'bag, wallet' pool of 7431 shared across classes [701, 703]; not assignable without disambiguation"
+704,belt,accessories,belt,exact,1.0,1:1,7015,6826,7015,A_exact,clean exact 1:1
+705,sunglasses,accessories,glasses,approximate,0.6,1:many,4985,4978,0,D_ambiguous_1many,"AMBIGUOUS: 'glasses' pool of 4985 shared across classes [705, 706]; not assignable without disambiguation"
+706,eyeglasses,accessories,glasses,approximate,0.6,1:many,4985,4978,0,D_ambiguous_1many,"AMBIGUOUS: 'glasses' pool of 4985 shared across classes [705, 706]; not assignable without disambiguation"
+707,watch,accessories,watch,exact,1.0,1:1,3473,3455,3473,A_exact,clean exact 1:1
+708,cap_hat,accessories,"headband, head covering, hair accessory",approximate,0.4,1:1,3579,3089,3579,C_low_conf,approximate 1:1 (conf 0.4)
+708,cap_hat,accessories,hat,exact,1.0,1:1,2592,2588,2592,A_exact,clean exact 1:1
+710,scarf_stole,accessories,scarf,approximate,0.8,1:1,1422,1410,1422,B_approx_safe,approximate 1:1 (conf 0.8)
+711,tie,accessories,tie,exact,1.0,1:1,1460,1458,1460,A_exact,clean exact 1:1
+712,gloves,accessories,glove,exact,1.0,1:1,1416,775,1416,A_exact,clean exact 1:1
+713,socks,accessories,sock,exact,1.0,1:1,2669,1496,2669,A_exact,clean exact 1:1

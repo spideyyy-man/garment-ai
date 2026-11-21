@@ -1,0 +1,3 @@
+INPUT_NOT_AVAILABLE for modanet. Required files:
+  - modanet2018_instances_train.json (COCO: images/annotations/categories)
+Configure paths in config/paths.json (copy paths.example.json). No counts produced.

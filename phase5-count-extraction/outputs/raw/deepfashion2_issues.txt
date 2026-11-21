@@ -1,0 +1,3 @@
+INPUT_NOT_AVAILABLE for deepfashion2. Required files:
+  - train/annos/  directory of per-image JSON files (item1..itemN with category_id/bounding_box/segmentation)
+Configure paths in config/paths.json (copy paths.example.json). No counts produced.

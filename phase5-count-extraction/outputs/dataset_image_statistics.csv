@@ -1,0 +1,6 @@
+dataset,n_images,n_instances,n_bbox_total,n_masks_total,n_invalid_total,n_duplicate_image_ids,license,commercial_use_allowed,status
+fashionpedia,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,CC BY 4.0 (per HuggingFace mirror; verify underlying image rights before commercial use),yes,PENDING_NO_DATA
+imaterialist_2019,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,Kaggle competition / research use,no,PENDING_NO_DATA
+deepfashion2,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,Access via Google Form; license unstated in repo -> TREAT AS NON-COMMERCIAL / research-only,no,PENDING_NO_DATA
+modanet,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,"CC BY-NC 4.0 (annotations, NON-COMMERCIAL); PaperDoll source images licensed separately",no,PENDING_NO_DATA
+deepfashion_v1,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,PENDING_NO_DATA,Non-commercial research only (CUHK MMLAB release agreement),no,PENDING_NO_DATA

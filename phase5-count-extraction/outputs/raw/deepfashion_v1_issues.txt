@@ -1,0 +1,5 @@
+INPUT_NOT_AVAILABLE for deepfashion_v1. Required files:
+  - list_category_cloth.txt
+  - list_category_img.txt
+  - list_bbox.txt (optional, for bbox counts)
+Configure paths in config/paths.json (copy paths.example.json). No counts produced.

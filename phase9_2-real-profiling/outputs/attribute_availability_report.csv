@@ -1,0 +1,468 @@
+split,original_category_id,original_name,category_instances,attribute_id,attribute_name,supercategory,n_instances_with_attr,pct_of_category
+train,0,"shirt, blouse",6161,115,symmetrical,silhouette,5574,90.5
+train,0,"shirt, blouse",6161,225,single breasted,opening type,5446,88.4
+train,0,"shirt, blouse",6161,295,no non-textile material,non-textile material type,5155,83.7
+train,0,"shirt, blouse",6161,316,no special manufacturing technique,"textile finishing, manufacturing techniques",4752,77.1
+train,0,"shirt, blouse",6161,317,plain (pattern),textile pattern,4085,66.3
+train,0,"shirt, blouse",6161,136,regular (fit),silhouette,3626,58.9
+train,0,"shirt, blouse",6161,146,above-the-hip (length),length,2979,48.4
+train,0,"shirt, blouse",6161,145,no waistline,waistline,1973,32.0
+train,0,"shirt, blouse",6161,142,normal waist,waistline,1932,31.4
+train,0,"shirt, blouse",6161,147,hip (length),length,1113,18.1
+train,0,"shirt, blouse",6161,322,check,textile pattern,735,11.9
+train,0,"shirt, blouse",6161,135,tight (fit),silhouette,724,11.8
+train,0,"shirt, blouse",6161,301,printed,"textile finishing, manufacturing techniques",585,9.5
+train,0,"shirt, blouse",6161,137,loose (fit),silhouette,403,6.5
+train,0,"shirt, blouse",6161,148,micro (length),length,317,5.1
+train,0,"shirt, blouse",6161,328,stripe,textile pattern,305,5.0
+train,0,"shirt, blouse",6161,298,washed,"textile finishing, manufacturing techniques",163,2.6
+train,0,"shirt, blouse",6161,141,high waist,waistline,154,2.5
+train,0,"shirt, blouse",6161,325,floral,textile pattern,150,2.4
+train,0,"shirt, blouse",6161,318,abstract,textile pattern,144,2.3
+train,0,"shirt, blouse",6161,323,dot,textile pattern,135,2.2
+train,0,"shirt, blouse",6161,149,mini (length),length,113,1.8
+train,0,"shirt, blouse",6161,304,pleat,"textile finishing, manufacturing techniques",72,1.2
+train,0,"shirt, blouse",6161,305,gathering,"textile finishing, manufacturing techniques",71,1.2
+train,0,"shirt, blouse",6161,312,applique(a),"textile finishing, manufacturing techniques",65,1.1
+train,0,"shirt, blouse",6161,229,zip-up,opening type,65,1.1
+train,0,"shirt, blouse",6161,114,asymmetrical,silhouette,59,1.0
+train,0,"shirt, blouse",6161,340,plant,textile pattern,45,0.7
+train,0,"shirt, blouse",6161,234,no opening,opening type,45,0.7
+train,0,"shirt, blouse",6161,227,lace up,opening type,37,0.6
+train,0,"shirt, blouse",6161,319,cartoon,textile pattern,37,0.6
+train,0,"shirt, blouse",6161,228,wrapping,opening type,34,0.6
+train,0,"shirt, blouse",6161,326,geometric,textile pattern,34,0.6
+train,0,"shirt, blouse",6161,138,oversized,silhouette,34,0.6
+train,0,"shirt, blouse",6161,314,rivet(a),"textile finishing, manufacturing techniques",31,0.5
+train,0,"shirt, blouse",6161,302,ruched,"textile finishing, manufacturing techniques",21,0.3
+train,0,"shirt, blouse",6161,283,metal,non-textile material type,16,0.3
+train,0,"shirt, blouse",6161,313,bead(a),"textile finishing, manufacturing techniques",15,0.2
+train,0,"shirt, blouse",6161,296,burnout,"textile finishing, manufacturing techniques",14,0.2
+train,0,"shirt, blouse",6161,281,plastic,non-textile material type,13,0.2
+train,0,"shirt, blouse",6161,140,dropped waistline,waistline,13,0.2
+train,0,"shirt, blouse",6161,333,leopard,animal,12,0.2
+train,0,"shirt, blouse",6161,335,cheetah,animal,11,0.2
+train,0,"shirt, blouse",6161,320,"letters, numbers",textile pattern,10,0.2
+train,0,"shirt, blouse",6161,308,cutout,"textile finishing, manufacturing techniques",10,0.2
+train,0,"shirt, blouse",6161,116,peplum,silhouette,9,0.1
+train,0,"shirt, blouse",6161,327,paisley,textile pattern,9,0.1
+train,0,"shirt, blouse",6161,324,fair isle,textile pattern,7,0.1
+train,0,"shirt, blouse",6161,310,perforated,"textile finishing, manufacturing techniques",7,0.1
+train,0,"shirt, blouse",6161,160,wrist-length,length,7,0.1
+train,0,"shirt, blouse",6161,331,chevron,textile pattern,6,0.1
+train,0,"shirt, blouse",6161,330,herringbone (pattern),textile pattern,6,0.1
+train,0,"shirt, blouse",6161,306,smocking,"textile finishing, manufacturing techniques",5,0.1
+train,0,"shirt, blouse",6161,339,toile de jouy,textile pattern,5,0.1
+train,0,"shirt, blouse",6161,204,set-in sleeve,nickname,5,0.1
+train,0,"shirt, blouse",6161,338,giraffe,animal,4,0.1
+train,0,"shirt, blouse",6161,163,shirt (collar),nickname,4,0.1
+train,0,"shirt, blouse",6161,321,camouflage,textile pattern,4,0.1
+train,0,"shirt, blouse",6161,150,above-the-knee (length),length,3,0.0
+train,0,"shirt, blouse",6161,336,peacock,animal,3,0.0
+train,0,"shirt, blouse",6161,332,argyle,textile pattern,3,0.0
+train,0,"shirt, blouse",6161,297,distressed,"textile finishing, manufacturing techniques",3,0.0
+train,0,"shirt, blouse",6161,226,double breasted,opening type,3,0.0
+train,0,"shirt, blouse",6161,151,knee (length),length,2,0.0
+train,0,"shirt, blouse",6161,290,suede,leather,2,0.0
+train,0,"shirt, blouse",6161,303,quilted,"textile finishing, manufacturing techniques",2,0.0
+train,0,"shirt, blouse",6161,286,gem,non-textile material type,2,0.0
+train,0,"shirt, blouse",6161,128,straight,silhouette,2,0.0
+train,0,"shirt, blouse",6161,315,sequin(a),"textile finishing, manufacturing techniques",2,0.0
+train,0,"shirt, blouse",6161,232,buckled (opening),opening type,2,0.0
+train,0,"shirt, blouse",6161,307,tiered,"textile finishing, manufacturing techniques",2,0.0
+train,0,"shirt, blouse",6161,337,zebra,animal,2,0.0
+train,0,"shirt, blouse",6161,139,empire waistline,waistline,1,0.0
+train,0,"shirt, blouse",6161,143,low waist,waistline,1,0.0
+train,0,"shirt, blouse",6161,126,peg,silhouette,1,0.0
+train,0,"shirt, blouse",6161,134,curved (fit),silhouette,1,0.0
+train,0,"shirt, blouse",6161,162,regular (collar),nickname,1,0.0
+train,0,"shirt, blouse",6161,231,chained (opening),opening type,1,0.0
+train,0,"shirt, blouse",6161,329,houndstooth (pattern),textile pattern,1,0.0
+train,0,"shirt, blouse",6161,334,snakeskin (pattern),animal,1,0.0
+train,0,"shirt, blouse",6161,153,midi,length,1,0.0
+train,0,"shirt, blouse",6161,300,frayed,"textile finishing, manufacturing techniques",1,0.0
+train,0,"shirt, blouse",6161,309,slit,"textile finishing, manufacturing techniques",1,0.0
+train,0,"shirt, blouse",6161,233,toggled (opening),opening type,1,0.0
+train,1,"top, t-shirt, sweatshirt",16548,295,no non-textile material,non-textile material type,14651,88.5
+train,1,"top, t-shirt, sweatshirt",16548,115,symmetrical,silhouette,14454,87.3
+train,1,"top, t-shirt, sweatshirt",16548,317,plain (pattern),textile pattern,11990,72.5
+train,1,"top, t-shirt, sweatshirt",16548,146,above-the-hip (length),length,9640,58.3
+train,1,"top, t-shirt, sweatshirt",16548,316,no special manufacturing technique,"textile finishing, manufacturing techniques",9211,55.7
+train,1,"top, t-shirt, sweatshirt",16548,145,no waistline,waistline,7972,48.2
+train,1,"top, t-shirt, sweatshirt",16548,136,regular (fit),silhouette,7418,44.8
+train,1,"top, t-shirt, sweatshirt",16548,135,tight (fit),silhouette,5628,34.0
+train,1,"top, t-shirt, sweatshirt",16548,0,classic (t-shirt),nickname,5462,33.0
+train,1,"top, t-shirt, sweatshirt",16548,147,hip (length),length,4211,25.4
+train,1,"top, t-shirt, sweatshirt",16548,301,printed,"textile finishing, manufacturing techniques",3825,23.1
+train,1,"top, t-shirt, sweatshirt",16548,142,normal waist,waistline,3754,22.7
+train,1,"top, t-shirt, sweatshirt",16548,11,tank (top),nickname,2181,13.2
+train,1,"top, t-shirt, sweatshirt",16548,141,high waist,waistline,1738,10.5
+train,1,"top, t-shirt, sweatshirt",16548,320,"letters, numbers",textile pattern,1461,8.8
+train,1,"top, t-shirt, sweatshirt",16548,137,loose (fit),silhouette,1224,7.4
+train,1,"top, t-shirt, sweatshirt",16548,8,crop (top),nickname,1105,6.7
+train,1,"top, t-shirt, sweatshirt",16548,10,camisole,nickname,1041,6.3
+train,1,"top, t-shirt, sweatshirt",16548,328,stripe,textile pattern,820,5.0
+train,1,"top, t-shirt, sweatshirt",16548,2,undershirt,nickname,567,3.4
+train,1,"top, t-shirt, sweatshirt",16548,305,gathering,"textile finishing, manufacturing techniques",528,3.2
+train,1,"top, t-shirt, sweatshirt",16548,325,floral,textile pattern,478,2.9
+train,1,"top, t-shirt, sweatshirt",16548,13,tube (top),nickname,474,2.9
+train,1,"top, t-shirt, sweatshirt",16548,16,hoodie,nickname,413,2.5
+train,1,"top, t-shirt, sweatshirt",16548,14,tunic (top),nickname,411,2.5
+train,1,"top, t-shirt, sweatshirt",16548,9,halter (top),nickname,360,2.2
+train,1,"top, t-shirt, sweatshirt",16548,319,cartoon,textile pattern,359,2.2
+train,1,"top, t-shirt, sweatshirt",16548,148,micro (length),length,322,1.9
+train,1,"top, t-shirt, sweatshirt",16548,312,applique(a),"textile finishing, manufacturing techniques",321,1.9
+train,1,"top, t-shirt, sweatshirt",16548,318,abstract,textile pattern,313,1.9
+train,1,"top, t-shirt, sweatshirt",16548,114,asymmetrical,silhouette,260,1.6
+train,1,"top, t-shirt, sweatshirt",16548,12,peasant (top),nickname,238,1.4
+train,1,"top, t-shirt, sweatshirt",16548,326,geometric,textile pattern,233,1.4
+train,1,"top, t-shirt, sweatshirt",16548,7,sailor (shirt),nickname,213,1.3
+train,1,"top, t-shirt, sweatshirt",16548,1,polo (shirt),nickname,198,1.2
+train,1,"top, t-shirt, sweatshirt",16548,323,dot,textile pattern,181,1.1
+train,1,"top, t-shirt, sweatshirt",16548,5,raglan (t-shirt),nickname,172,1.0
+train,1,"top, t-shirt, sweatshirt",16548,313,bead(a),"textile finishing, manufacturing techniques",163,1.0
+train,1,"top, t-shirt, sweatshirt",16548,304,pleat,"textile finishing, manufacturing techniques",158,1.0
+train,1,"top, t-shirt, sweatshirt",16548,302,ruched,"textile finishing, manufacturing techniques",144,0.9
+train,1,"top, t-shirt, sweatshirt",16548,281,plastic,non-textile material type,138,0.8
+train,1,"top, t-shirt, sweatshirt",16548,308,cutout,"textile finishing, manufacturing techniques",136,0.8
+train,1,"top, t-shirt, sweatshirt",16548,322,check,textile pattern,134,0.8
+train,1,"top, t-shirt, sweatshirt",16548,138,oversized,silhouette,130,0.8
+train,1,"top, t-shirt, sweatshirt",16548,149,mini (length),length,122,0.7
+train,1,"top, t-shirt, sweatshirt",16548,314,rivet(a),"textile finishing, manufacturing techniques",120,0.7
+train,1,"top, t-shirt, sweatshirt",16548,116,peplum,silhouette,114,0.7
+train,1,"top, t-shirt, sweatshirt",16548,139,empire waistline,waistline,109,0.7
+train,1,"top, t-shirt, sweatshirt",16548,296,burnout,"textile finishing, manufacturing techniques",108,0.7
+train,1,"top, t-shirt, sweatshirt",16548,6,rugby (shirt),nickname,96,0.6
+train,1,"top, t-shirt, sweatshirt",16548,15,smock (top),nickname,87,0.5
+train,1,"top, t-shirt, sweatshirt",16548,3,henley (shirt),nickname,81,0.5
+train,1,"top, t-shirt, sweatshirt",16548,4,ringer (t-shirt),nickname,79,0.5
+train,1,"top, t-shirt, sweatshirt",16548,315,sequin(a),"textile finishing, manufacturing techniques",77,0.5
+train,1,"top, t-shirt, sweatshirt",16548,340,plant,textile pattern,75,0.5
+train,1,"top, t-shirt, sweatshirt",16548,140,dropped waistline,waistline,66,0.4
+train,1,"top, t-shirt, sweatshirt",16548,286,gem,non-textile material type,52,0.3
+train,1,"top, t-shirt, sweatshirt",16548,327,paisley,textile pattern,51,0.3
+train,1,"top, t-shirt, sweatshirt",16548,333,leopard,animal,50,0.3
+train,1,"top, t-shirt, sweatshirt",16548,283,metal,non-textile material type,44,0.3
+train,1,"top, t-shirt, sweatshirt",16548,321,camouflage,textile pattern,44,0.3
+train,1,"top, t-shirt, sweatshirt",16548,310,perforated,"textile finishing, manufacturing techniques",37,0.2
+train,1,"top, t-shirt, sweatshirt",16548,307,tiered,"textile finishing, manufacturing techniques",34,0.2
+train,1,"top, t-shirt, sweatshirt",16548,324,fair isle,textile pattern,34,0.2
+train,1,"top, t-shirt, sweatshirt",16548,335,cheetah,animal,32,0.2
+train,1,"top, t-shirt, sweatshirt",16548,331,chevron,textile pattern,25,0.2
+train,1,"top, t-shirt, sweatshirt",16548,332,argyle,textile pattern,23,0.1
+train,1,"top, t-shirt, sweatshirt",16548,299,embossed,"textile finishing, manufacturing techniques",23,0.1
+train,1,"top, t-shirt, sweatshirt",16548,282,rubber,non-textile material type,21,0.1
+train,1,"top, t-shirt, sweatshirt",16548,144,basque (wasitline),waistline,21,0.1
+train,1,"top, t-shirt, sweatshirt",16548,306,smocking,"textile finishing, manufacturing techniques",20,0.1
+train,1,"top, t-shirt, sweatshirt",16548,289,fur,non-textile material type,19,0.1
+train,1,"top, t-shirt, sweatshirt",16548,309,slit,"textile finishing, manufacturing techniques",19,0.1
+train,1,"top, t-shirt, sweatshirt",16548,339,toile de jouy,textile pattern,18,0.1
+train,1,"top, t-shirt, sweatshirt",16548,182,round (neck),neckline type,15,0.1
+train,1,"top, t-shirt, sweatshirt",16548,334,snakeskin (pattern),animal,14,0.1
+train,1,"top, t-shirt, sweatshirt",16548,297,distressed,"textile finishing, manufacturing techniques",14,0.1
+train,1,"top, t-shirt, sweatshirt",16548,337,zebra,animal,13,0.1
+train,1,"top, t-shirt, sweatshirt",16548,338,giraffe,animal,12,0.1
+train,1,"top, t-shirt, sweatshirt",16548,329,houndstooth (pattern),textile pattern,10,0.1
+train,1,"top, t-shirt, sweatshirt",16548,298,washed,"textile finishing, manufacturing techniques",10,0.1
+train,1,"top, t-shirt, sweatshirt",16548,330,herringbone (pattern),textile pattern,10,0.1
+train,1,"top, t-shirt, sweatshirt",16548,150,above-the-knee (length),length,8,0.0
+train,1,"top, t-shirt, sweatshirt",16548,311,lining,"textile finishing, manufacturing techniques",6,0.0
+train,1,"top, t-shirt, sweatshirt",16548,134,curved (fit),silhouette,6,0.0
+train,1,"top, t-shirt, sweatshirt",16548,198,turtle (neck),neckline type,5,0.0
+train,1,"top, t-shirt, sweatshirt",16548,151,knee (length),length,5,0.0
+train,1,"top, t-shirt, sweatshirt",16548,160,wrist-length,length,5,0.0
+train,1,"top, t-shirt, sweatshirt",16548,204,set-in sleeve,nickname,4,0.0
+train,1,"top, t-shirt, sweatshirt",16548,181,crew (neck),neckline type,4,0.0
+train,1,"top, t-shirt, sweatshirt",16548,336,peacock,animal,2,0.0
+train,1,"top, t-shirt, sweatshirt",16548,290,suede,leather,2,0.0
+train,1,"top, t-shirt, sweatshirt",16548,285,feather,non-textile material type,2,0.0
+train,1,"top, t-shirt, sweatshirt",16548,303,quilted,"textile finishing, manufacturing techniques",2,0.0
+train,1,"top, t-shirt, sweatshirt",16548,292,crocodile,leather,2,0.0
+train,1,"top, t-shirt, sweatshirt",16548,300,frayed,"textile finishing, manufacturing techniques",2,0.0
+train,1,"top, t-shirt, sweatshirt",16548,153,midi,length,2,0.0
+train,1,"top, t-shirt, sweatshirt",16548,159,three quarter (length),length,2,0.0
+train,1,"top, t-shirt, sweatshirt",16548,155,floor (length),length,2,0.0
+train,1,"top, t-shirt, sweatshirt",16548,120,trumpet,silhouette,2,0.0
+train,1,"top, t-shirt, sweatshirt",16548,197,high (neck),neckline type,2,0.0
+train,1,"top, t-shirt, sweatshirt",16548,183,v-neck,neckline type,2,0.0
+train,1,"top, t-shirt, sweatshirt",16548,154,maxi (length),length,1,0.0
+train,1,"top, t-shirt, sweatshirt",16548,185,oval (neck),neckline type,1,0.0
+train,1,"top, t-shirt, sweatshirt",16548,199,cowl (neck),neckline type,1,0.0
+train,1,"top, t-shirt, sweatshirt",16548,143,low waist,waistline,1,0.0
+train,1,"top, t-shirt, sweatshirt",16548,293,snakeskin,leather,1,0.0
+train,1,"top, t-shirt, sweatshirt",16548,179,collarless,neckline type,1,0.0
+train,1,"top, t-shirt, sweatshirt",16548,133,high low,silhouette,1,0.0
+train,1,"top, t-shirt, sweatshirt",16548,152,below the knee (length),length,1,0.0
+train,6,pants,12414,295,no non-textile material,non-textile material type,11826,95.3
+train,6,pants,12414,317,plain (pattern),textile pattern,11304,91.1
+train,6,pants,12414,316,no special manufacturing technique,"textile finishing, manufacturing techniques",8471,68.2
+train,6,pants,12414,154,maxi (length),length,7953,64.1
+train,6,pants,12414,230,fly (opening),opening type,7531,60.7
+train,6,pants,12414,115,symmetrical,silhouette,7316,58.9
+train,6,pants,12414,136,regular (fit),silhouette,5659,45.6
+train,6,pants,12414,142,normal waist,waistline,4284,34.5
+train,6,pants,12414,36,jeans,nickname,3764,30.3
+train,6,pants,12414,135,tight (fit),silhouette,3380,27.2
+train,6,pants,12414,128,straight,silhouette,2503,20.2
+train,6,pants,12414,298,washed,"textile finishing, manufacturing techniques",2500,20.1
+train,6,pants,12414,143,low waist,waistline,2281,18.4
+train,6,pants,12414,38,leggings,nickname,1787,14.4
+train,6,pants,12414,234,no opening,opening type,982,7.9
+train,6,pants,12414,137,loose (fit),silhouette,938,7.6
+train,6,pants,12414,126,peg,silhouette,678,5.5
+train,6,pants,12414,297,distressed,"textile finishing, manufacturing techniques",643,5.2
+train,6,pants,12414,141,high waist,waistline,627,5.1
+train,6,pants,12414,153,midi,length,621,5.0
+train,6,pants,12414,132,wide leg,silhouette,466,3.8
+train,6,pants,12414,155,floor (length),length,367,3.0
+train,6,pants,12414,49,crop (pants),nickname,350,2.8
+train,6,pants,12414,301,printed,"textile finishing, manufacturing techniques",327,2.6
+train,6,pants,12414,44,sailor (pants),nickname,283,2.3
+train,6,pants,12414,46,peg (pants),nickname,269,2.2
+train,6,pants,12414,304,pleat,"textile finishing, manufacturing techniques",245,2.0
+train,6,pants,12414,125,bootcut,silhouette,224,1.8
+train,6,pants,12414,229,zip-up,opening type,208,1.7
+train,6,pants,12414,42,capri (pants),nickname,183,1.5
+train,6,pants,12414,322,check,textile pattern,179,1.4
+train,6,pants,12414,41,culottes,nickname,178,1.4
+train,6,pants,12414,325,floral,textile pattern,151,1.2
+train,6,pants,12414,283,metal,non-textile material type,145,1.2
+train,6,pants,12414,328,stripe,textile pattern,141,1.1
+train,6,pants,12414,37,sweatpants,nickname,115,0.9
+train,6,pants,12414,138,oversized,silhouette,110,0.9
+train,6,pants,12414,318,abstract,textile pattern,107,0.9
+train,6,pants,12414,305,gathering,"textile finishing, manufacturing techniques",107,0.9
+train,6,pants,12414,39,hip-huggers (pants),nickname,103,0.8
+train,6,pants,12414,134,curved (fit),silhouette,93,0.7
+train,6,pants,12414,45,jodhpur,nickname,85,0.7
+train,6,pants,12414,319,cartoon,textile pattern,74,0.6
+train,6,pants,12414,326,geometric,textile pattern,73,0.6
+train,6,pants,12414,40,cargo (pants),nickname,67,0.5
+train,6,pants,12414,131,baggy,silhouette,59,0.5
+train,6,pants,12414,281,plastic,non-textile material type,55,0.4
+train,6,pants,12414,312,applique(a),"textile finishing, manufacturing techniques",55,0.4
+train,6,pants,12414,282,rubber,non-textile material type,54,0.4
+train,6,pants,12414,43,harem (pants),nickname,53,0.4
+train,6,pants,12414,152,below the knee (length),length,46,0.4
+train,6,pants,12414,314,rivet(a),"textile finishing, manufacturing techniques",45,0.4
+train,6,pants,12414,323,dot,textile pattern,44,0.4
+train,6,pants,12414,127,pencil,silhouette,40,0.3
+train,6,pants,12414,124,bell bottom,silhouette,38,0.3
+train,6,pants,12414,309,slit,"textile finishing, manufacturing techniques",35,0.3
+train,6,pants,12414,48,track (pants),nickname,33,0.3
+train,6,pants,12414,300,frayed,"textile finishing, manufacturing techniques",33,0.3
+train,6,pants,12414,225,single breasted,opening type,27,0.2
+train,6,pants,12414,47,camo (pants),nickname,23,0.2
+train,6,pants,12414,320,"letters, numbers",textile pattern,22,0.2
+train,6,pants,12414,327,paisley,textile pattern,20,0.2
+train,6,pants,12414,331,chevron,textile pattern,19,0.2
+train,6,pants,12414,324,fair isle,textile pattern,18,0.1
+train,6,pants,12414,321,camouflage,textile pattern,18,0.1
+train,6,pants,12414,340,plant,textile pattern,17,0.1
+train,6,pants,12414,313,bead(a),"textile finishing, manufacturing techniques",15,0.1
+train,6,pants,12414,334,snakeskin (pattern),animal,14,0.1
+train,6,pants,12414,296,burnout,"textile finishing, manufacturing techniques",13,0.1
+train,6,pants,12414,333,leopard,animal,12,0.1
+train,6,pants,12414,308,cutout,"textile finishing, manufacturing techniques",12,0.1
+train,6,pants,12414,120,trumpet,silhouette,12,0.1
+train,6,pants,12414,329,houndstooth (pattern),textile pattern,11,0.1
+train,6,pants,12414,302,ruched,"textile finishing, manufacturing techniques",11,0.1
+train,6,pants,12414,151,knee (length),length,8,0.1
+train,6,pants,12414,306,smocking,"textile finishing, manufacturing techniques",8,0.1
+train,6,pants,12414,118,flare,silhouette,8,0.1
+train,6,pants,12414,114,asymmetrical,silhouette,7,0.1
+train,6,pants,12414,315,sequin(a),"textile finishing, manufacturing techniques",7,0.1
+train,6,pants,12414,335,cheetah,animal,7,0.1
+train,6,pants,12414,337,zebra,animal,7,0.1
+train,6,pants,12414,303,quilted,"textile finishing, manufacturing techniques",6,0.0
+train,6,pants,12414,149,mini (length),length,6,0.0
+train,6,pants,12414,330,herringbone (pattern),textile pattern,6,0.0
+train,6,pants,12414,145,no waistline,waistline,5,0.0
+train,6,pants,12414,332,argyle,textile pattern,5,0.0
+train,6,pants,12414,226,double breasted,opening type,5,0.0
+train,6,pants,12414,339,toile de jouy,textile pattern,5,0.0
+train,6,pants,12414,299,embossed,"textile finishing, manufacturing techniques",5,0.0
+train,6,pants,12414,338,giraffe,animal,4,0.0
+train,6,pants,12414,286,gem,non-textile material type,4,0.0
+train,6,pants,12414,289,fur,non-textile material type,4,0.0
+train,6,pants,12414,310,perforated,"textile finishing, manufacturing techniques",3,0.0
+train,6,pants,12414,150,above-the-knee (length),length,3,0.0
+train,6,pants,12414,311,lining,"textile finishing, manufacturing techniques",2,0.0
+train,6,pants,12414,227,lace up,opening type,2,0.0
+train,6,pants,12414,146,above-the-hip (length),length,1,0.0
+train,6,pants,12414,290,suede,leather,1,0.0
+train,6,pants,12414,222,slash (pocket),nickname,1,0.0
+train,6,pants,12414,133,high low,silhouette,1,0.0
+train,6,pants,12414,307,tiered,"textile finishing, manufacturing techniques",1,0.0
+train,6,pants,12414,117,circle,silhouette,1,0.0
+val,0,"shirt, blouse",102,225,single breasted,opening type,92,90.2
+val,0,"shirt, blouse",102,295,no non-textile material,non-textile material type,87,85.3
+val,0,"shirt, blouse",102,115,symmetrical,silhouette,84,82.4
+val,0,"shirt, blouse",102,316,no special manufacturing technique,"textile finishing, manufacturing techniques",65,63.7
+val,0,"shirt, blouse",102,317,plain (pattern),textile pattern,64,62.7
+val,0,"shirt, blouse",102,136,regular (fit),silhouette,49,48.0
+val,0,"shirt, blouse",102,145,no waistline,waistline,30,29.4
+val,0,"shirt, blouse",102,147,hip (length),length,29,28.4
+val,0,"shirt, blouse",102,142,normal waist,waistline,22,21.6
+val,0,"shirt, blouse",102,146,above-the-hip (length),length,19,18.6
+val,0,"shirt, blouse",102,135,tight (fit),silhouette,19,18.6
+val,0,"shirt, blouse",102,137,loose (fit),silhouette,18,17.6
+val,0,"shirt, blouse",102,322,check,textile pattern,13,12.7
+val,0,"shirt, blouse",102,328,stripe,textile pattern,11,10.8
+val,0,"shirt, blouse",102,141,high waist,waistline,11,10.8
+val,0,"shirt, blouse",102,298,washed,"textile finishing, manufacturing techniques",6,5.9
+val,0,"shirt, blouse",102,325,floral,textile pattern,5,4.9
+val,0,"shirt, blouse",102,302,ruched,"textile finishing, manufacturing techniques",5,4.9
+val,0,"shirt, blouse",102,323,dot,textile pattern,5,4.9
+val,0,"shirt, blouse",102,148,micro (length),length,4,3.9
+val,0,"shirt, blouse",102,305,gathering,"textile finishing, manufacturing techniques",3,2.9
+val,0,"shirt, blouse",102,318,abstract,textile pattern,2,2.0
+val,0,"shirt, blouse",102,114,asymmetrical,silhouette,2,2.0
+val,0,"shirt, blouse",102,138,oversized,silhouette,2,2.0
+val,0,"shirt, blouse",102,149,mini (length),length,2,2.0
+val,0,"shirt, blouse",102,324,fair isle,textile pattern,2,2.0
+val,0,"shirt, blouse",102,301,printed,"textile finishing, manufacturing techniques",2,2.0
+val,0,"shirt, blouse",102,304,pleat,"textile finishing, manufacturing techniques",2,2.0
+val,0,"shirt, blouse",102,321,camouflage,textile pattern,1,1.0
+val,0,"shirt, blouse",102,319,cartoon,textile pattern,1,1.0
+val,0,"shirt, blouse",102,228,wrapping,opening type,1,1.0
+val,0,"shirt, blouse",102,229,zip-up,opening type,1,1.0
+val,0,"shirt, blouse",102,326,geometric,textile pattern,1,1.0
+val,0,"shirt, blouse",102,227,lace up,opening type,1,1.0
+val,0,"shirt, blouse",102,286,gem,non-textile material type,1,1.0
+val,0,"shirt, blouse",102,320,"letters, numbers",textile pattern,1,1.0
+val,0,"shirt, blouse",102,313,bead(a),"textile finishing, manufacturing techniques",1,1.0
+val,0,"shirt, blouse",102,333,leopard,animal,1,1.0
+val,0,"shirt, blouse",102,312,applique(a),"textile finishing, manufacturing techniques",1,1.0
+val,1,"top, t-shirt, sweatshirt",477,295,no non-textile material,non-textile material type,440,92.2
+val,1,"top, t-shirt, sweatshirt",477,115,symmetrical,silhouette,440,92.2
+val,1,"top, t-shirt, sweatshirt",477,317,plain (pattern),textile pattern,367,76.9
+val,1,"top, t-shirt, sweatshirt",477,146,above-the-hip (length),length,304,63.7
+val,1,"top, t-shirt, sweatshirt",477,316,no special manufacturing technique,"textile finishing, manufacturing techniques",276,57.9
+val,1,"top, t-shirt, sweatshirt",477,145,no waistline,waistline,213,44.7
+val,1,"top, t-shirt, sweatshirt",477,136,regular (fit),silhouette,200,41.9
+val,1,"top, t-shirt, sweatshirt",477,135,tight (fit),silhouette,192,40.3
+val,1,"top, t-shirt, sweatshirt",477,0,classic (t-shirt),nickname,141,29.6
+val,1,"top, t-shirt, sweatshirt",477,142,normal waist,waistline,102,21.4
+val,1,"top, t-shirt, sweatshirt",477,301,printed,"textile finishing, manufacturing techniques",80,16.8
+val,1,"top, t-shirt, sweatshirt",477,11,tank (top),nickname,78,16.4
+val,1,"top, t-shirt, sweatshirt",477,147,hip (length),length,76,15.9
+val,1,"top, t-shirt, sweatshirt",477,141,high waist,waistline,64,13.4
+val,1,"top, t-shirt, sweatshirt",477,137,loose (fit),silhouette,56,11.7
+val,1,"top, t-shirt, sweatshirt",477,8,crop (top),nickname,46,9.6
+val,1,"top, t-shirt, sweatshirt",477,10,camisole,nickname,46,9.6
+val,1,"top, t-shirt, sweatshirt",477,325,floral,textile pattern,32,6.7
+val,1,"top, t-shirt, sweatshirt",477,328,stripe,textile pattern,28,5.9
+val,1,"top, t-shirt, sweatshirt",477,9,halter (top),nickname,20,4.2
+val,1,"top, t-shirt, sweatshirt",477,318,abstract,textile pattern,18,3.8
+val,1,"top, t-shirt, sweatshirt",477,13,tube (top),nickname,18,3.8
+val,1,"top, t-shirt, sweatshirt",477,114,asymmetrical,silhouette,15,3.1
+val,1,"top, t-shirt, sweatshirt",477,139,empire waistline,waistline,14,2.9
+val,1,"top, t-shirt, sweatshirt",477,14,tunic (top),nickname,14,2.9
+val,1,"top, t-shirt, sweatshirt",477,305,gathering,"textile finishing, manufacturing techniques",12,2.5
+val,1,"top, t-shirt, sweatshirt",477,2,undershirt,nickname,12,2.5
+val,1,"top, t-shirt, sweatshirt",477,302,ruched,"textile finishing, manufacturing techniques",11,2.3
+val,1,"top, t-shirt, sweatshirt",477,326,geometric,textile pattern,11,2.3
+val,1,"top, t-shirt, sweatshirt",477,12,peasant (top),nickname,10,2.1
+val,1,"top, t-shirt, sweatshirt",477,319,cartoon,textile pattern,9,1.9
+val,1,"top, t-shirt, sweatshirt",477,312,applique(a),"textile finishing, manufacturing techniques",8,1.7
+val,1,"top, t-shirt, sweatshirt",477,16,hoodie,nickname,7,1.5
+val,1,"top, t-shirt, sweatshirt",477,304,pleat,"textile finishing, manufacturing techniques",7,1.5
+val,1,"top, t-shirt, sweatshirt",477,148,micro (length),length,7,1.5
+val,1,"top, t-shirt, sweatshirt",477,5,raglan (t-shirt),nickname,6,1.3
+val,1,"top, t-shirt, sweatshirt",477,7,sailor (shirt),nickname,6,1.3
+val,1,"top, t-shirt, sweatshirt",477,320,"letters, numbers",textile pattern,6,1.3
+val,1,"top, t-shirt, sweatshirt",477,324,fair isle,textile pattern,4,0.8
+val,1,"top, t-shirt, sweatshirt",477,313,bead(a),"textile finishing, manufacturing techniques",4,0.8
+val,1,"top, t-shirt, sweatshirt",477,149,mini (length),length,4,0.8
+val,1,"top, t-shirt, sweatshirt",477,4,ringer (t-shirt),nickname,4,0.8
+val,1,"top, t-shirt, sweatshirt",477,322,check,textile pattern,3,0.6
+val,1,"top, t-shirt, sweatshirt",477,15,smock (top),nickname,3,0.6
+val,1,"top, t-shirt, sweatshirt",477,3,henley (shirt),nickname,3,0.6
+val,1,"top, t-shirt, sweatshirt",477,327,paisley,textile pattern,3,0.6
+val,1,"top, t-shirt, sweatshirt",477,286,gem,non-textile material type,2,0.4
+val,1,"top, t-shirt, sweatshirt",477,333,leopard,animal,2,0.4
+val,1,"top, t-shirt, sweatshirt",477,1,polo (shirt),nickname,2,0.4
+val,1,"top, t-shirt, sweatshirt",477,307,tiered,"textile finishing, manufacturing techniques",2,0.4
+val,1,"top, t-shirt, sweatshirt",477,138,oversized,silhouette,2,0.4
+val,1,"top, t-shirt, sweatshirt",477,323,dot,textile pattern,2,0.4
+val,1,"top, t-shirt, sweatshirt",477,337,zebra,animal,2,0.4
+val,1,"top, t-shirt, sweatshirt",477,198,turtle (neck),neckline type,1,0.2
+val,1,"top, t-shirt, sweatshirt",477,311,lining,"textile finishing, manufacturing techniques",1,0.2
+val,1,"top, t-shirt, sweatshirt",477,315,sequin(a),"textile finishing, manufacturing techniques",1,0.2
+val,1,"top, t-shirt, sweatshirt",477,283,metal,non-textile material type,1,0.2
+val,1,"top, t-shirt, sweatshirt",477,297,distressed,"textile finishing, manufacturing techniques",1,0.2
+val,1,"top, t-shirt, sweatshirt",477,281,plastic,non-textile material type,1,0.2
+val,1,"top, t-shirt, sweatshirt",477,308,cutout,"textile finishing, manufacturing techniques",1,0.2
+val,1,"top, t-shirt, sweatshirt",477,332,argyle,textile pattern,1,0.2
+val,1,"top, t-shirt, sweatshirt",477,314,rivet(a),"textile finishing, manufacturing techniques",1,0.2
+val,1,"top, t-shirt, sweatshirt",477,335,cheetah,animal,1,0.2
+val,1,"top, t-shirt, sweatshirt",477,140,dropped waistline,waistline,1,0.2
+val,1,"top, t-shirt, sweatshirt",477,150,above-the-knee (length),length,1,0.2
+val,1,"top, t-shirt, sweatshirt",477,182,round (neck),neckline type,1,0.2
+val,1,"top, t-shirt, sweatshirt",477,296,burnout,"textile finishing, manufacturing techniques",1,0.2
+val,6,pants,314,115,symmetrical,silhouette,312,99.4
+val,6,pants,314,295,no non-textile material,non-textile material type,304,96.8
+val,6,pants,314,317,plain (pattern),textile pattern,279,88.9
+val,6,pants,314,230,fly (opening),opening type,225,71.7
+val,6,pants,314,316,no special manufacturing technique,"textile finishing, manufacturing techniques",203,64.6
+val,6,pants,314,154,maxi (length),length,200,63.7
+val,6,pants,314,135,tight (fit),silhouette,129,41.1
+val,6,pants,314,36,jeans,nickname,109,34.7
+val,6,pants,314,136,regular (fit),silhouette,103,32.8
+val,6,pants,314,142,normal waist,waistline,91,29.0
+val,6,pants,314,38,leggings,nickname,90,28.7
+val,6,pants,314,128,straight,silhouette,83,26.4
+val,6,pants,314,298,washed,"textile finishing, manufacturing techniques",68,21.7
+val,6,pants,314,137,loose (fit),silhouette,59,18.8
+val,6,pants,314,141,high waist,waistline,36,11.5
+val,6,pants,314,132,wide leg,silhouette,30,9.6
+val,6,pants,314,155,floor (length),length,28,8.9
+val,6,pants,314,44,sailor (pants),nickname,25,8.0
+val,6,pants,314,143,low waist,waistline,23,7.3
+val,6,pants,314,297,distressed,"textile finishing, manufacturing techniques",21,6.7
+val,6,pants,314,229,zip-up,opening type,21,6.7
+val,6,pants,314,126,peg,silhouette,18,5.7
+val,6,pants,314,153,midi,length,16,5.1
+val,6,pants,314,125,bootcut,silhouette,15,4.8
+val,6,pants,314,304,pleat,"textile finishing, manufacturing techniques",12,3.8
+val,6,pants,314,134,curved (fit),silhouette,12,3.8
+val,6,pants,314,46,peg (pants),nickname,11,3.5
+val,6,pants,314,49,crop (pants),nickname,8,2.5
+val,6,pants,314,131,baggy,silhouette,6,1.9
+val,6,pants,314,325,floral,textile pattern,6,1.9
+val,6,pants,314,328,stripe,textile pattern,6,1.9
+val,6,pants,314,305,gathering,"textile finishing, manufacturing techniques",6,1.9
+val,6,pants,314,322,check,textile pattern,6,1.9
+val,6,pants,314,41,culottes,nickname,6,1.9
+val,6,pants,314,301,printed,"textile finishing, manufacturing techniques",5,1.6
+val,6,pants,314,326,geometric,textile pattern,4,1.3
+val,6,pants,314,37,sweatpants,nickname,4,1.3
+val,6,pants,314,138,oversized,silhouette,4,1.3
+val,6,pants,314,39,hip-huggers (pants),nickname,4,1.3
+val,6,pants,314,312,applique(a),"textile finishing, manufacturing techniques",4,1.3
+val,6,pants,314,318,abstract,textile pattern,4,1.3
+val,6,pants,314,323,dot,textile pattern,4,1.3
+val,6,pants,314,319,cartoon,textile pattern,3,1.0
+val,6,pants,314,42,capri (pants),nickname,3,1.0
+val,6,pants,314,43,harem (pants),nickname,3,1.0
+val,6,pants,314,47,camo (pants),nickname,2,0.6
+val,6,pants,314,152,below the knee (length),length,2,0.6
+val,6,pants,314,40,cargo (pants),nickname,2,0.6
+val,6,pants,314,300,frayed,"textile finishing, manufacturing techniques",2,0.6
+val,6,pants,314,225,single breasted,opening type,2,0.6
+val,6,pants,314,124,bell bottom,silhouette,2,0.6
+val,6,pants,314,310,perforated,"textile finishing, manufacturing techniques",1,0.3
+val,6,pants,314,321,camouflage,textile pattern,1,0.3
+val,6,pants,314,329,houndstooth (pattern),textile pattern,1,0.3
+val,6,pants,314,320,"letters, numbers",textile pattern,1,0.3
+val,6,pants,314,324,fair isle,textile pattern,1,0.3
+val,6,pants,314,314,rivet(a),"textile finishing, manufacturing techniques",1,0.3
+val,6,pants,314,330,herringbone (pattern),textile pattern,1,0.3
+val,6,pants,314,226,double breasted,opening type,1,0.3
+val,6,pants,314,286,gem,non-textile material type,1,0.3
+val,6,pants,314,290,suede,leather,1,0.3
+val,6,pants,314,48,track (pants),nickname,1,0.3
+val,6,pants,314,340,plant,textile pattern,1,0.3
+val,6,pants,314,303,quilted,"textile finishing, manufacturing techniques",1,0.3
+val,6,pants,314,306,smocking,"textile finishing, manufacturing techniques",1,0.3

@@ -1,0 +1,27 @@
+# Redundant prepared upload bundle (the tracked files are the source of truth)
+*.zip
+
+# Local dataset artifacts — datasets are acquired in Colab, never committed
+# (ModaNet / DeepFashion2 / iMaterialist etc. are non-commercial research-only)
+01_original_annotations/
+02_*/
+03_*/
+04_*/
+05_*/
+06_*/
+*.jpg
+*.jpeg
+*.png
+
+# Credentials that dataset docs reference — must never be committed
+kaggle.json
+*.pem
+*.key
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
+.ipynb_checkpoints/
+__pycache__/
+*.pyc

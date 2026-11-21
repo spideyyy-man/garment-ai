@@ -1,0 +1,3 @@
+INPUT_NOT_AVAILABLE for imaterialist_2019. Required files:
+  - train.csv (columns: ImageId, EncodedPixels, ClassId[, Height, Width])
+Configure paths in config/paths.json (copy paths.example.json). No counts produced.

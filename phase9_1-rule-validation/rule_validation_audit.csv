@@ -1,0 +1,21 @@
+rule_id,original_category,target_canonical,original_outcome_tier,attribute_existence_check,semantic_safety_finding,issue_found,correction_applied,final_outcome_tier,status
+R01,"top, t-shirt, sweatshirt",106 tank_camisole,SAFE,UNVERIFIED_UNTIL_PROFILE (confirmed at runtime via rule_evidence_matched.csv),"WEAK: 'sleeveless' triggered SAFE, but sleeveless is necessary-not-sufficient (crop/blouse also sleeveless)",YES,"Removed 'sleeveless'; now requires distinctive tank/camisole/strap nickname",SAFE,FIXED
+R02,"top, t-shirt, sweatshirt",107 crop_top,SAFE,UNVERIFIED_UNTIL_PROFILE,"RISK: 'cropped' could match a cropped-SLEEVE attribute, not top length",PARTIAL,"Kept 'cropped' but profiler now logs matched supercategory; confidence=low; CONFIRM length-context before use",SAFE,PASS_WITH_CAUTION
+R03,"top, t-shirt, sweatshirt",102 polo,SAFE,UNVERIFIED_UNTIL_PROFILE,"'polo' is a distinctive collar/nickname token",NO,none,SAFE,PASS
+R04,"top, t-shirt, sweatshirt",109 sweatshirt_hoodie,SAFE,UNVERIFIED_UNTIL_PROFILE,"WEAK: bare 'hood' triggered SAFE, but coats/parkas have hoods",YES,"Removed 'hood'; now requires 'hoodie'/'sweatshirt' nickname",SAFE,FIXED
+R05,"top, t-shirt, sweatshirt",101 t_shirt,SAFE,UNVERIFIED_UNTIL_PROFILE,"Explicit t-shirt/tee nickname only; never a default",NO,none,SAFE,PASS
+R06,"top, t-shirt, sweatshirt",0 generic,BROAD_ONLY,n/a,"Generic fallback, not a class",NO,none,BROAD_ONLY,PASS
+R07,"shirt, blouse",105 blouse_top,SAFE,UNVERIFIED_UNTIL_PROFILE,"Explicit 'blouse' token; distinctive",NO,none,SAFE,PASS
+R08,"shirt, blouse",0 generic,BROAD_ONLY,n/a,"UNSAFE: BROAD was assigned to specific class casual_shirt(103) - guesses a subtype from no evidence",YES,"Retargeted to generic shirt bucket (id 0); 103/104 left UNRESOLVED-by-design",BROAD_ONLY,FIXED
+R09,pants,201 jeans,SAFE,UNVERIFIED_UNTIL_PROFILE,"Denim textile / jeans token; distinctive",NO,none,SAFE,PASS
+R10,pants,206 leggings,SAFE,UNVERIFIED_UNTIL_PROFILE,"Explicit leggings token; low expected yield (often under cat 21)",NO,none,SAFE,PASS
+R11,pants,205 joggers_trackpants,SAFE,UNVERIFIED_UNTIL_PROFILE,"jogger/sweatpant/track token; distinctive",NO,none,SAFE,PASS
+R12,pants,202 trousers_formal,UNRESOLVED,n/a,"Correctly UNRESOLVED-by-design (no formality attribute)",NO,none,UNRESOLVED,PASS
+R13,pants,203 chinos,UNRESOLVED,n/a,"Correctly UNRESOLVED-by-design",NO,none,UNRESOLVED,PASS
+R14,pants,0 generic,BROAD_ONLY,n/a,"Generic fallback, not a class",NO,none,BROAD_ONLY,PASS
+R15,"bag, wallet",702 backpack,SAFE,UNVERIFIED_UNTIL_PROFILE,"Distinctive 'backpack' token; generic bag never auto-backpack",NO,none,SAFE,PASS
+R16,"bag, wallet",703 wallet_clutch,SAFE,UNVERIFIED_UNTIL_PROFILE,"Distinctive 'wallet'/'clutch' token",NO,none,SAFE,PASS
+R17,"bag, wallet",0 generic,BROAD_ONLY,n/a,"UNSAFE: BROAD was assigned to specific class handbag(701) - guesses handbag from no evidence",YES,"Retargeted to generic bag bucket (id 0); handbag(701) left unassigned here",BROAD_ONLY,FIXED
+R18,glasses,705 sunglasses,SAFE,UNVERIFIED_UNTIL_PROFILE,"WEAK: 'shade' token collides with color names",YES,"Removed 'shade'; requires explicit sunglasses/tinted/dark-lens token",SAFE,FIXED
+R19,glasses,706 eyeglasses,SAFE,UNVERIFIED_UNTIL_PROFILE,"Explicit clear/optical-lens token",NO,none,SAFE,PASS
+R20,glasses,0 generic,BROAD_ONLY,n/a,"Generic fallback; expected dominant if no lens attribute exists",NO,none,BROAD_ONLY,PASS

@@ -1,0 +1,23 @@
+{
+  "_comment": "Copy this file to paths.json and set absolute paths to YOUR downloaded annotation files. Scripts read these READ-ONLY. Datasets are NOT downloaded automatically. Respect each dataset's license (see README).",
+  "fashionpedia": {
+    "train_json": "D:/datasets/fashionpedia/instances_attributes_train2020.json",
+    "val_json": "D:/datasets/fashionpedia/instances_attributes_val2020.json"
+  },
+  "imaterialist_2019": {
+    "train_csv": "D:/datasets/imaterialist-fashion-2019/train.csv",
+    "label_descriptions": "D:/datasets/imaterialist-fashion-2019/label_descriptions.json"
+  },
+  "deepfashion2": {
+    "annos_dir": "D:/datasets/deepfashion2/train/annos",
+    "image_dir": "D:/datasets/deepfashion2/train/image"
+  },
+  "modanet": {
+    "instances_json": "D:/datasets/modanet/annotations/modanet2018_instances_train.json"
+  },
+  "deepfashion_v1": {
+    "list_category_cloth": "D:/datasets/deepfashion/Anno_coarse/list_category_cloth.txt",
+    "list_category_img": "D:/datasets/deepfashion/Anno_coarse/list_category_img.txt",
+    "list_bbox": "D:/datasets/deepfashion/Anno_coarse/list_bbox.txt"
+  }
+}

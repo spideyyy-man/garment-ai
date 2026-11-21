@@ -1,0 +1,161 @@
+{
+  "schema_version": "3.0",
+  "generated": "2026-11-19",
+  "project": "Wardrobe OS - Garment Intelligence",
+  "description": "Unified annotation structure for merging public datasets with custom-collected wardrobe data. COCO-compatible. Classification (category) is kept STRICTLY separate from attributes: a garment has ONE category and MANY attribute fields.",
+  "conventions": {
+    "bbox_format": "xywh_pixels — [x_min, y_min, width, height] in absolute pixels (COCO convention).",
+    "segmentation_polygon": "List of [x1,y1,x2,y2,...] float rings (COCO polygon).",
+    "segmentation_rle": "COCO RLE object { size:[h,w], counts:string }.",
+    "missing_values": "Every attribute and the category accept 'unknown' and 'not_visible'. Never guess a value to fill a field.",
+    "ids": "canonical_class_id references canonical_categories.json. 900/901/902 = other/unknown/not_visible."
+  },
+  "image_record": {
+    "fields": {
+      "image_id": { "type": "string", "required": true, "desc": "Globally unique id (prefix with source, e.g. 'fp_000123', 'custom_000045')." },
+      "file_name": { "type": "string", "required": true },
+      "width": { "type": "integer", "required": true },
+      "height": { "type": "integer", "required": true },
+      "source_dataset": { "type": "string", "required": true, "enum": ["fashionpedia", "imaterialist_2019", "deepfashion2", "modanet", "deepfashion_v1", "custom"] },
+      "capture_condition": { "type": "string", "required": true, "enum": ["flat_lay", "hanger", "folded", "on_person", "product_studio", "street", "unknown"], "desc": "The four wardrobe-critical conditions (flat_lay/hanger/folded/on_person) exist ONLY in custom data; all public datasets are product_studio/street/on_person." },
+      "license": { "type": "string", "required": true, "desc": "Carried from dataset provenance; 'owned' for custom." },
+      "attribution_required": { "type": "boolean", "required": true },
+      "commercial_use_allowed": { "type": "string", "required": true, "enum": ["yes", "no", "unverified"] }
+    }
+  },
+  "annotation_record": {
+    "fields": {
+      "annotation_id": { "type": "string", "required": true },
+      "image_id": { "type": "string", "required": true },
+      "canonical_class_id": { "type": "integer", "required": true, "desc": "Exactly one. The garment CATEGORY." },
+      "category_confidence": { "type": "float", "required": false, "range": [0.0, 1.0] },
+      "mapped_from_approximate": { "type": "boolean", "required": true, "desc": "TRUE if this label came from an approximate dataset mapping (see dataset_mapping.json). Keeps approximate provenance visible; never silently treated as exact." },
+      "bbox": { "type": "array", "required": false, "format": "xywh_pixels" },
+      "segmentation": { "type": "object", "required": false, "schema": { "type": "polygon|rle", "data": "ring list or RLE object" } },
+      "landmarks": { "type": "array", "required": false, "desc": "Optional; per-dataset landmark scheme (DF2/DFv1). Not unified in v1." },
+      "attributes": {
+        "type": "object",
+        "required": true,
+        "desc": "Separate descriptive fields. All optional per-field; use 'unknown'/'not_visible' when absent.",
+        "fields": {
+          "color": { "multi": true, "values": ["black", "white", "grey", "blue", "navy", "red", "maroon", "green", "olive", "yellow", "orange", "brown", "beige", "pink", "purple", "gold", "silver", "multicolor", "unknown", "not_visible"] },
+          "pattern": { "multi": false, "values": ["solid", "striped", "checked", "floral", "printed", "graphic", "polka_dot", "animal", "colorblock", "bandhani", "block_print", "embroidered", "other", "unknown", "not_visible"] },
+          "style": { "multi": false, "values": ["casual", "formal", "sporty", "party", "ethnic_festive", "loungewear", "other", "unknown"] },
+          "material": { "multi": false, "values": ["cotton", "denim", "wool", "silk", "polyester", "leather", "linen", "knit", "chiffon_georgette", "velvet", "other", "unknown", "not_visible"] },
+          "fit": { "multi": false, "values": ["skinny", "slim", "regular", "loose_oversized", "wide", "not_applicable", "unknown"] },
+          "sleeve_length": { "multi": false, "values": ["sleeveless", "short", "three_quarter", "long", "not_applicable", "unknown", "not_visible"] },
+          "occasion": { "multi": false, "values": ["daily", "work", "festive", "wedding", "sports", "sleep", "other", "unknown"] },
+          "neckline": { "multi": false, "optional": true, "values": ["round", "v_neck", "collar", "polo", "turtleneck", "boat", "other", "unknown", "not_visible"] },
+          "length": { "multi": false, "optional": true, "values": ["cropped", "regular", "long", "ankle", "capri", "knee", "mini", "midi", "maxi", "not_applicable", "unknown"] },
+          "work_type": { "multi": false, "optional": true, "desc": "Ethnic embellishment.", "values": ["plain", "zari", "mirror", "sequin", "embroidery", "print", "stonework", "other", "not_applicable", "unknown"] },
+          "closure": { "multi": false, "optional": true, "values": ["buttons", "zip", "open", "pullover", "hook", "drawstring", "other", "not_applicable", "unknown"] }
+        }
+      },
+      "provenance": {
+        "type": "object",
+        "required": true,
+        "fields": {
+          "source_dataset": { "type": "string", "required": true },
+          "original_category_id": { "type": "string", "required": true, "desc": "Preserved verbatim from the source dataset; never discarded." },
+          "original_category_name": { "type": "string", "required": true, "desc": "Preserved verbatim." },
+          "mapping_type": { "type": "string", "required": true, "enum": ["exact", "approximate", "unavailable", "native"], "desc": "'native' = custom data labelled directly in canonical taxonomy." },
+          "mapping_confidence": { "type": "float", "required": true, "range": [0.0, 1.0] },
+          "license": { "type": "string", "required": true },
+          "conversion_notes": { "type": "string", "required": false }
+        }
+      }
+    }
+  },
+  "sample_records": {
+    "from_public_dataset_approximate": {
+      "image": {
+        "image_id": "df2_000123",
+        "file_name": "df2_000123.jpg",
+        "width": 800,
+        "height": 1067,
+        "source_dataset": "deepfashion2",
+        "capture_condition": "on_person",
+        "license": "research-only (unverified commercial)",
+        "attribution_required": true,
+        "commercial_use_allowed": "no"
+      },
+      "annotation": {
+        "annotation_id": "df2_000123_a1",
+        "image_id": "df2_000123",
+        "canonical_class_id": 101,
+        "category_confidence": null,
+        "mapped_from_approximate": true,
+        "bbox": [210, 150, 360, 420],
+        "segmentation": { "type": "polygon", "data": [[212, 152, 568, 150, 570, 560, 210, 558]] },
+        "landmarks": null,
+        "attributes": {
+          "color": ["white"],
+          "pattern": "solid",
+          "style": "casual",
+          "material": "knit",
+          "fit": "regular",
+          "sleeve_length": "short",
+          "occasion": "daily",
+          "neckline": "round",
+          "length": "regular",
+          "work_type": "not_applicable",
+          "closure": "pullover"
+        },
+        "provenance": {
+          "source_dataset": "deepfashion2",
+          "original_category_id": "1",
+          "original_category_name": "short sleeve top",
+          "mapping_type": "approximate",
+          "mapping_confidence": 0.6,
+          "license": "research-only",
+          "conversion_notes": "DF2 cuts by sleeve; sleeve_length set to short."
+        }
+      }
+    },
+    "from_custom_ethnic_native": {
+      "image": {
+        "image_id": "custom_000045",
+        "file_name": "custom_000045.jpg",
+        "width": 1024,
+        "height": 1024,
+        "source_dataset": "custom",
+        "capture_condition": "hanger",
+        "license": "owned",
+        "attribution_required": false,
+        "commercial_use_allowed": "yes"
+      },
+      "annotation": {
+        "annotation_id": "custom_000045_a1",
+        "image_id": "custom_000045",
+        "canonical_class_id": 509,
+        "category_confidence": 1.0,
+        "mapped_from_approximate": false,
+        "bbox": [180, 90, 640, 880],
+        "segmentation": { "type": "polygon", "data": [[182, 92, 820, 95, 818, 965, 180, 960]] },
+        "landmarks": null,
+        "attributes": {
+          "color": ["maroon", "gold"],
+          "pattern": "embroidered",
+          "style": "ethnic_festive",
+          "material": "silk",
+          "fit": "regular",
+          "sleeve_length": "long",
+          "occasion": "festive",
+          "neckline": "collar",
+          "length": "long",
+          "work_type": "zari",
+          "closure": "buttons"
+        },
+        "provenance": {
+          "source_dataset": "custom",
+          "original_category_id": "509",
+          "original_category_name": "kurta",
+          "mapping_type": "native",
+          "mapping_confidence": 1.0,
+          "license": "owned",
+          "conversion_notes": "Labelled directly in canonical taxonomy."
+        }
+      }
+    }
+  }
+}

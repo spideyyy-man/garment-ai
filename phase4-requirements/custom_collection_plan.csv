@@ -1,0 +1,67 @@
+class_id,class_name,macro_category,scope,priority,reason_custom_needed,custom_instances_total,flat_lay,hanger,folded,on_person,est_images
+101,t_shirt,upperwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+102,polo,upperwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+103,casual_shirt,upperwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+104,formal_shirt,upperwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+105,blouse_top,upperwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+106,tank_camisole,upperwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+107,crop_top,upperwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+108,sweater_pullover,upperwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+109,sweatshirt_hoodie,upperwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+201,jeans,bottomwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+202,trousers_formal,bottomwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+203,chinos,bottomwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+204,shorts,bottomwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+205,joggers_trackpants,bottomwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+206,leggings,bottomwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+207,skirt,bottomwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+208,palazzo,bottomwear,custom,P2,No public subtype labels / absent from datasets,400,140,120,60,80,347
+301,jacket,outerwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+302,blazer,outerwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+303,coat_overcoat,outerwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+304,puffer_winter_coat,outerwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+305,cardigan,outerwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+306,waistcoat_vest,outerwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+307,raincoat,outerwear,deferred,P4,Deferred to later version,0,0,0,0,0,0
+401,dress,one_piece,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,200,90,70,40,0,200
+402,jumpsuit,one_piece,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+403,romper,one_piece,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+501,saree,traditional_ethnic,custom,P1,Zero/near-zero public coverage,400,140,120,60,80,347
+502,blouse_choli,traditional_ethnic,custom,P1,Zero/near-zero public coverage,400,140,120,60,80,347
+503,salwar_kameez,traditional_ethnic,custom,P1,Zero/near-zero public coverage,400,140,120,60,80,347
+504,kurti,traditional_ethnic,custom,P1,Zero/near-zero public coverage,400,140,120,60,80,347
+505,lehenga_choli,traditional_ethnic,custom,P1,Zero/near-zero public coverage,400,140,120,60,80,347
+506,anarkali,traditional_ethnic,custom,P1,Zero/near-zero public coverage,400,140,120,60,80,347
+507,sharara_gharara,traditional_ethnic,custom,P1,Zero/near-zero public coverage,400,140,120,60,80,347
+508,dupatta,traditional_ethnic,custom,P1,Zero/near-zero public coverage,400,140,120,60,80,347
+509,kurta,traditional_ethnic,custom,P1,Zero/near-zero public coverage,400,140,120,60,80,347
+510,kurta_pyjama_set,traditional_ethnic,custom,P1,Zero/near-zero public coverage,250,88,75,38,50,218
+511,sherwani,traditional_ethnic,custom,P1,Zero/near-zero public coverage,400,140,120,60,80,347
+512,nehru_jacket,traditional_ethnic,custom,P1,Zero/near-zero public coverage,250,88,75,38,50,218
+513,dhoti,traditional_ethnic,custom,P1,Zero/near-zero public coverage,250,88,75,38,50,218
+514,lungi,traditional_ethnic,custom,P1,Zero/near-zero public coverage,250,88,75,38,50,218
+515,churidar_pyjama,traditional_ethnic,custom,P1,Zero/near-zero public coverage,250,88,75,38,50,218
+601,sneakers,footwear,custom,P2,No public subtype labels / absent from datasets,400,140,120,60,80,347
+602,casual_shoes,footwear,custom,P2,No public subtype labels / absent from datasets,400,140,120,60,80,347
+603,formal_shoes,footwear,custom,P2,No public subtype labels / absent from datasets,400,140,120,60,80,347
+604,loafers,footwear,custom,P2,No public subtype labels / absent from datasets,400,140,120,60,80,347
+605,sandals,footwear,custom,P2,No public subtype labels / absent from datasets,400,140,120,60,80,347
+606,slippers_flipflops,footwear,custom,P2,No public subtype labels / absent from datasets,400,140,120,60,80,347
+607,heels,footwear,custom,P2,No public subtype labels / absent from datasets,400,140,120,60,80,347
+608,flats,footwear,custom,P2,No public subtype labels / absent from datasets,400,140,120,60,80,347
+609,boots,footwear,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+610,sports_shoes,footwear,custom,P2,No public subtype labels / absent from datasets,400,140,120,60,80,347
+611,ethnic_footwear,footwear,custom,P2,No public subtype labels / absent from datasets,400,140,120,60,80,347
+701,handbag,accessories,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+702,backpack,accessories,custom,P2,No public subtype labels / absent from datasets,250,88,75,38,50,218
+703,wallet_clutch,accessories,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+704,belt,accessories,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,100,45,35,20,0,100
+705,sunglasses,accessories,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,100,45,35,20,0,100
+706,eyeglasses,accessories,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,100,45,35,20,0,100
+707,watch,accessories,custom,P2,No public subtype labels / absent from datasets,150,52,45,22,30,129
+708,cap_hat,accessories,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,100,45,35,20,0,100
+709,headwear_ethnic,accessories,custom,P2,No public subtype labels / absent from datasets,250,88,75,38,50,218
+710,scarf_stole,accessories,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,150,68,52,30,0,150
+711,tie,accessories,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,100,45,35,20,0,100
+712,gloves,accessories,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,100,45,35,20,0,100
+713,socks,accessories,initial,P3,Public data lacks flat-lay/hanger/folded wardrobe conditions,100,45,35,20,0,100

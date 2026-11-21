@@ -1,0 +1,47 @@
+original_id,original_name,class_bucket,is_wearable_item,n_images,n_instances,out_mapping_type,confidence,canonical_ids
+0,"shirt, blouse",whole_garment,yes,6217,6263,approximate,0.6,103|105
+1,"top, t-shirt, sweatshirt",whole_garment,yes,16639,17025,approximate,0.5,101|109
+2,sweater,whole_garment,yes,1506,1515,exact,1.0,108
+3,cardigan,whole_garment,yes,1113,1119,exact,1.0,305
+4,jacket,whole_garment,yes,7921,8016,exact,0.9,301
+5,vest,whole_garment,yes,738,741,approximate,0.6,306
+6,pants,whole_garment,yes,12660,12728,approximate,0.5,201|202|203
+7,shorts,whole_garment,yes,2851,2862,exact,1.0,204
+8,skirt,whole_garment,yes,5196,5208,exact,1.0,207
+9,coat,whole_garment,yes,3188,3228,approximate,0.8,303
+10,dress,whole_garment,yes,19172,19247,exact,1.0,401
+11,jumpsuit,whole_garment,yes,943,943,exact,0.9,402
+12,cape,whole_garment,yes,157,157,unavailable,0.0,
+13,glasses,accessory,yes,4978,4985,approximate,0.6,705|706
+14,hat,accessory,yes,2588,2592,exact,1.0,708
+15,"headband, head covering, hair accessory",accessory,yes,3089,3579,approximate,0.4,708
+16,tie,accessory,yes,1458,1460,exact,1.0,711
+17,glove,accessory,yes,775,1416,exact,1.0,712
+18,watch,accessory,yes,3455,3473,exact,1.0,707
+19,belt,accessory,yes,6826,7015,exact,1.0,704
+20,leg warmer,accessory,yes,68,126,unavailable,0.0,
+21,"tights, stockings",accessory,yes,2264,4448,unavailable,0.0,
+22,sock,accessory,yes,1496,2669,exact,1.0,713
+23,shoe,footwear,yes,24758,47940,approximate,0.4,
+24,"bag, wallet",accessory,yes,7112,7431,approximate,0.6,701|703
+25,scarf,accessory,yes,1410,1422,approximate,0.8,710
+26,umbrella,other,no,139,140,unavailable,0.0,
+27,hood,garment_part,no,1248,1258,unmapped,0.0,
+28,collar,garment_part,no,10009,10377,unmapped,0.0,
+29,lapel,garment_part,no,6017,6107,unmapped,0.0,
+30,epaulette,garment_part,no,514,888,unmapped,0.0,
+31,sleeve,garment_part,no,30207,60890,unmapped,0.0,
+32,pocket,garment_part,no,13462,27720,unmapped,0.0,
+33,neckline,garment_part,no,34055,35187,unmapped,0.0,
+34,buckle,decorative_construction,no,3165,3367,unmapped,0.0,
+35,zipper,decorative_construction,no,4228,8185,unmapped,0.0,
+36,applique,decorative_construction,no,1715,3590,unmapped,0.0,
+37,bead,decorative_construction,no,1788,5191,unmapped,0.0,
+38,bow,decorative_construction,no,396,534,unmapped,0.0,
+39,flower,decorative_construction,no,719,1404,unmapped,0.0,
+40,fringe,decorative_construction,no,367,618,unmapped,0.0,
+41,ribbon,decorative_construction,no,238,283,unmapped,0.0,
+42,rivet,decorative_construction,no,1817,5036,unmapped,0.0,
+43,ruffle,decorative_construction,no,1781,2483,unmapped,0.0,
+44,sequin,decorative_construction,no,378,942,unmapped,0.0,
+45,tassel,decorative_construction,no,100,374,unmapped,0.0,
