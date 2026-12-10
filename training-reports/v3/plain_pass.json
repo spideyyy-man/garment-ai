@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "run": "/content/drive/MyDrive/wardrobe-os/training_runs/v3_intelligence_lab_01/recovery_tests/plain_1796294148362692352",
+  "epochs": [
+    1,
+    2,
+    3
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "teacher_sha256": "44f0d8bc8d35d46bcc568591fb09034102831735348965dc2db0b3341db142ec",
+  "batch": 16,
+  "epochs": [
+    1,
+    2,
+    3
+  ],
+  "loss_columns": [
+    "train/dis_loss",
+    "val/dis_loss"
+  ]
+}

@@ -25,3 +25,11 @@ Thumbs.db
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+
+# Model checkpoints and exported binaries
+*.pt
+*.pth
+*.onnx
+*.safetensors
+.env
+.env.*
