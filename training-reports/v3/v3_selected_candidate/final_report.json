@@ -1,0 +1,40 @@
+{
+  "selected_model": "control_n_10",
+  "pytorch_metrics": {
+    "metrics/precision(B)": 0.6126134051741641,
+    "metrics/recall(B)": 0.5754678832835567,
+    "metrics/mAP50(B)": 0.6097562031910428,
+    "metrics/mAP50-95(B)": 0.490219107861055,
+    "metrics/precision(M)": 0.6134407922533686,
+    "metrics/recall(M)": 0.575647677839084,
+    "metrics/mAP50(M)": 0.6084424908958742,
+    "metrics/mAP50-95(M)": 0.46612841515414105,
+    "fitness": 0.9563475230151961
+  },
+  "onnx_metrics": {
+    "metrics/precision(B)": 0.6661516184835187,
+    "metrics/recall(B)": 0.5406359762931623,
+    "metrics/mAP50(B)": 0.6105025265424088,
+    "metrics/mAP50-95(B)": 0.489496345144094,
+    "metrics/precision(M)": 0.645046322658064,
+    "metrics/recall(M)": 0.5594784426727653,
+    "metrics/mAP50(M)": 0.6103011024263791,
+    "metrics/mAP50-95(M)": 0.4646703223500563,
+    "fitness": 0.9541666674941502
+  },
+  "benchmark": {
+    "v2": {
+      "median_ms": 27.65358350097813,
+      "p95_ms": 71.93808955062195
+    },
+    "v3_pytorch": {
+      "median_ms": 15.434594500220555,
+      "p95_ms": 17.63041385001997
+    },
+    "v3_onnx": {
+      "median_ms": 12.164194499746372,
+      "p95_ms": 15.003985300063505
+    }
+  },
+  "independent_test_required": true
+}

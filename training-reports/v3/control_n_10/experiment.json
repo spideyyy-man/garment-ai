@@ -1,0 +1,15 @@
+{
+  "dataset_signature": "0139b83bf627da5a072898db9113978649bbc28908cc8589beb731e89c407b3d",
+  "data": "/content/wardrobe_v3/dataset/wardrobe_balanced.yaml",
+  "start": "/content/drive/MyDrive/wardrobe-os/training_runs/v3_intelligence_lab_01/baseline_v2/best.pt",
+  "start_sha256": "e816c73aad859a222aafa45892e0d617eb838950bb4ba869e8f332fda713cc22",
+  "epochs": 10,
+  "batch": 16,
+  "workers": 2,
+  "seed": 42,
+  "imgsz": 640,
+  "teacher": null,
+  "teacher_sha256": null,
+  "dis": null,
+  "version": "8.4.225"
+}

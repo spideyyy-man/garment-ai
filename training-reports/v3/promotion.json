@@ -1,0 +1,10 @@
+{
+  "validation_gate_pass": false,
+  "independent_test_required": true,
+  "available_arms": [
+    "v2",
+    "teacher",
+    "control",
+    "distilled"
+  ]
+}
